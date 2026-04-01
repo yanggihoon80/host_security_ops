@@ -1,8 +1,9 @@
-# LinkValue Host Security Ops
+# Host Security Ops
 
 ## 개요
 
-LinkValue Host Security Ops는 시큐리티와 운영(Ops) 파이프라인을 지원하는 스크립트 모음입니다. 이 프로젝트는 호스트 보안 점검, 루트킷 탐지, 불필요 임시파일 정리, 프로세스 제어 및 백업 자동화에 중점을 둡니다.
+Host Security Ops는 시큐리티와 운영(Ops) 파이프라인을 지원하는 스크립트 모음입니다. 
+이 프로젝트는 호스트 보안 점검, 루트킷 탐지, 불필요 임시파일 정리, 프로세스 제어 및 백업 자동화에 중점을 둡니다.
 
 ## 포함된 스크립트
 
