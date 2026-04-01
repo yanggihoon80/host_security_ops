@@ -1,0 +1,37 @@
+# General
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.DS_Store
+
+# Editor directories
+/.idea/
+/.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.env
+
+# Shell and build artifacts
+*.pid
+*.pid.lock
+*.sqlite3
+*.db
+*.tar.gz
+*.zip
+
+# Private keys and certificates
+*.key
+*.crt
+*.pem
+*.cert
+
+# OS files
+Thumbs.db
+Desktop.ini
